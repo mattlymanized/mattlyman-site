@@ -352,11 +352,12 @@ footer{{padding:28px 0 40px;font-size:.85rem;color:var(--muted);text-align:cente
  <div class="wrap about">
   <div>
    <h2>About</h2>
-   <p class="lead">I review customer calls, talk to the people who said yes and the ones who said no, and build programs around what I find. Nearly 20 years in marketing, most recently at Chef, LeanData, and Flosum, where I managed managers, ran teams of 4 to 7, and built a lot of the machinery myself: a Marketo rebuild, executive dashboards, a competitor-tracking agent.</p>
+   <p class="lead">I'm a B2B marketing executive. Software companies bring me in when marketing isn't producing the pipeline it should, and I rebuild it: the team, the story and the systems behind it.</p>
+   <p>I review customer calls, talk to the people who said yes and the ones who said no, and build programs around what I find. Nearly 20 years in marketing, most recently at Chef, LeanData, and Flosum, where I managed managers, ran teams of 4 to 7, and built a lot of the machinery myself: a Marketo rebuild, executive dashboards, a competitor-tracking agent.</p>
    <p>At Flosum, I scrapped product-first messaging and rebuilt the strategic narrative from the ground up, then made sure the numbers behind it were ones Sales believed. <a href="#b2h">Here's how I think about buyers.</a></p>
    <p>I use AI to build the context and keep people on the decisions. <a href="#ai">Here's what that looks like.</a></p>
    <p>My job is to coach my team well enough that they can take my job and go find a bigger one.</p>
-   <p>Alongside my early software roles, I also ran sales and marketing for a craft beer publication.</p>
+   <p>Alongside my early software roles, I also ran sales and marketing for a craft beer publication. Before any of it, I started out in collections with a theater degree. <a href="/story/">Here's the whole story.</a></p>
   </div>
   <figure class="photo-fig">
    <div class="photo"><img src="/images/matt-cycling.jpg" width="900" height="1200" loading="lazy" alt="Matt Lyman in a yellow cycling jersey and blue helmet, riding into low sun"></div>
@@ -569,6 +570,119 @@ footer{{padding:28px 0 40px;font-size:.85rem;color:var(--muted);text-align:cente
 '''
 open(f"{OUT}/index.html","w").write(page)
 
+# story page: /story/
+STORY_TITLE="My story | Matt Lyman"
+STORY_DESC="My first job in business was collections. How a theater major ended up rebuilding marketing at Chef, LeanData, and Flosum."
+story_paras=[
+"My first job in business was collections. I call it my SDR years.",
+"I'd finished a theater degree at Western Washington University, acting and playwriting, and in 2004 I took a job as a recovery representative at B-Line, a bankruptcy management company in Seattle. I spent five years making those calls and ended up supervising the team. It's about as close to an SDR seat as you can get: a list, a phone, and people who don't want to hear from you. So I know how that job works and what the people doing it need to succeed, and that's shaped how I've worked with SDR teams ever since.",
+"Outside work, I was doing the thing I'd trained for. I volunteered as marketing director for Ghost Light Theatricals, a nonprofit theater company. I wrote the plans and the press releases, sat on the board, and grew the audience about 30% a year. That was my first marketing job, and nobody paid me for it.",
+"In 2009 B-Line opened a marketing department and I was the first person in it. I trained the six reps hired after me, ran the rollout of a new CRM, built the sales content, and got every RFP out the door on time. The servicing business we were selling grew six times over.",
+"From 2011 to 2015 I was at G2 Web Services, marketing payment risk services to financial companies around the world. I ran marketing for one of its two business units. That meant 20-plus events a year, a three-day client conference that brought in 200 people from around the world, and a Salesforce admin certification because someone had to keep the CRM clean. New accounts grew 70% and revenue nearly 47%. I finished an MBA in global marketing along the way.",
+"I also started writing about beer. In 2012 I signed on as a correspondent for AmericanCraftBeer.com, where I was the fourth person on the team. By 2014 I was running sales and marketing, and by the time I stepped away in 2017 the team was past 20. Readership went up 700%, and we brewed and released a nationwide collaboration beer. One of my old managers still tells people to ask me about beer.",
+"In 2015 I joined Chef Software as marketing programs manager, running programs and marketing ops. Chef made open-source infrastructure automation software, so most future customers were already using the product for free, and we were running product-led growth before anyone called it that. I rebuilt Marketo from scratch, attribution included, and an outside auditor later rated it best-in-class. I built the gates and usage triggers that moved people from free to paid. Later I took on the SDR team as well and ran it for more than a year, and while I had it the team averaged more than 120% of quota. Over seven years I went from programs manager to Director of Revenue Marketing to Director of Marketing, running a team of seven. The company grew about 2.7x, Progress acquired it in 2020, and I joined the business unit's leadership team.",
+"LeanData brought me in as VP of Demand Generation in 2022. The team had been running growth-at-all-costs, and my job was to build a demand model that could scale without it. In 2023 we cut demand gen spend 41% and marketing-sourced pipeline still grew 45%. Marketing's share of new business pipeline went from 18% to 43%, and it topped 50% in two quarters. We rebuilt lead scoring around who actually buys, and lead-to-opportunity conversion went from 1.3% to over 10% for seven straight months. I also opened Financial Services as a new vertical, built on first- and third-party research. That year FINITE named me one of its Influential 30 marketers in B2B SaaS.",
+"At Flosum I reported to the CEO, and there wasn't much of a marketing function when I arrived. I built one: a team of five, a product marketing function that hadn't existed, and a new way of working with our agencies. We threw out the product-first messaging and rebuilt the story from the top. Monthly organic search impressions went from about 70,000 to over a million. Cost per paid MQL fell 87% in six months. I built a Claude agent with product marketing that reads competitor news so Sales doesn't have to, and I programmed our AI SDR.",
+"Looking back, I keep getting hired into the part that's broken or the part that doesn't exist yet. Part of the reason is that I came up through ops, so I can build the machine myself instead of writing a brief for someone else. The other part is the playwriting degree. I care a lot about what the machine says.",
+'I call how I work <a href="/#b2h">B2H, business to human</a>. B2B and B2C are labels for whose budget it is. Either way the buyer is a person, with fears and hopes and a to-do list that\'s too long, and marketing works when it finds the gap they\'re living with and fills it. I get those stories from customer calls, from the people who said yes and the ones who said no. These days <a href="/#ai">AI does a lot of the gathering</a>. People still make the call.',
+'I\'ve been hiring and managing teams for nearly 15 years, including managing managers. My job is to coach my team well enough that they can take my job and go find a bigger one. One of my former direct reports runs demand generation at Ivo now. <a href="/#people">Here\'s what people who worked with me say.</a>',
+'Most of my time outside work goes to community. On March 21, 2020, I rode 32.1 miles for World Down Syndrome Day. In 2021 and 2022 that became 321 miles over three days, Bellingham to Portland, with friends riding legs beside me. In 2022 we started <a href="https://www.ride4all.org" rel="noopener">R.I.D.E. 4 ALL</a>, a nonprofit for inclusive recreation, where I\'m co-founder and treasurer. The ride has since turned into Day of Play, a free event where kids of all abilities play together. I\'m president of the Highline Special Needs PTA, and I spent two years on the board of what\'s now the Down Syndrome Center.',
+"You'll probably find me on a bike.",
+]
+story_ld=json.dumps({"@context":"https://schema.org","@graph":[
+ {"@type":["AboutPage","Article"],"@id":SITE+"/story/#webpage","url":SITE+"/story/","name":"My story","headline":"My story","description":STORY_DESC,"inLanguage":"en-US","datePublished":"2026-12-11","dateModified":"2026-12-11","image":SITE+"/images/matt-cycling.jpg",
+  "author":{"@id":SITE+"/#person"},"about":{"@id":SITE+"/#person"},"mainEntity":{"@id":SITE+"/#person"},"isPartOf":{"@id":SITE+"/#website"}},
+ {"@type":"Person","@id":SITE+"/#person","name":"Matt Lyman","url":SITE+"/"}
+]},indent=1)
+LEAD_CLS=' class="lead"'
+story_body="\n".join("  <p"+(LEAD_CLS if i==0 else "")+">"+x+"</p>" for i,x in enumerate(story_paras))
+story_css="""
+:root{--slate:#46605A;--slate-dk:#2F433E;--ink:#22302D;--muted:#5E6B68;--yellow:#F4C430;--yellow-soft:#FBE9A6;--bg:#F6F7F5;--card:#FFFFFF;--line:#E3E7E4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.75 Montserrat,system-ui,-apple-system,Segoe UI,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--slate);text-decoration-thickness:2px;text-underline-offset:3px}
+a:hover{color:var(--slate-dk)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.nav{position:sticky;top:0;z-index:50;background:rgba(246,247,245,.93);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.navin{display:flex;align-items:center;gap:18px;padding-top:10px;padding-bottom:10px}
+.brand{font:400 1.3rem Anton,Impact,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--slate);text-decoration:none;white-space:nowrap}
+.navin .back{margin-left:auto;font:600 .85rem Montserrat,sans-serif;color:var(--ink);text-decoration:none;padding:.45em .85em;border-radius:999px}
+.navin .back:hover{background:#fff}
+.btn{display:inline-block;font:700 .95rem Montserrat,sans-serif;padding:.8em 1.4em;border-radius:999px;text-decoration:none;border:2px solid var(--slate);transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.primary{background:var(--slate);color:#fff}
+.btn.primary:hover{background:var(--slate-dk);color:#fff}
+.btn.ghost{background:transparent;color:var(--slate)}
+.btn.ghost:hover{background:#fff}
+article{max-width:720px;margin:0 auto;padding:48px 20px 24px}
+h1{font:400 clamp(3rem,9vw,5.4rem)/.95 Anton,Impact,"Arial Narrow",sans-serif;letter-spacing:.01em;text-transform:uppercase;color:var(--slate);margin:0 0 .45em}
+article p{margin:0 0 1.15em}
+article p.lead{font-size:1.25rem;font-weight:600;background:var(--yellow-soft);border-radius:14px;padding:18px 22px;color:var(--slate-dk)}
+figure{margin:28px 0 8px}
+.photo{border-radius:20px;overflow:hidden;box-shadow:0 8px 28px rgba(34,48,45,.14)}
+figcaption{font-size:.8rem;color:var(--muted);padding:8px 2px 0}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:32px 0 0;padding-top:28px;border-top:1px solid var(--line)}
+footer{padding:28px 0 40px;font-size:.85rem;color:var(--muted);text-align:center}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+"""
+story_page=f'''<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+{GTM_HEAD}
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{e(STORY_TITLE)}</title>
+<meta name="description" content="{e(STORY_DESC)}">
+<link rel="canonical" href="{SITE}/story/">
+<meta name="author" content="Matt Lyman">
+<meta property="og:type" content="article">
+<meta property="og:url" content="{SITE}/story/">
+<meta property="og:title" content="{e(STORY_TITLE)}">
+<meta property="og:description" content="{e(STORY_DESC)}">
+<meta property="og:image" content="{SITE}/images/og-image-2.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{e(STORY_TITLE)}">
+<meta name="twitter:description" content="{e(STORY_DESC)}">
+<meta name="twitter:image" content="{SITE}/images/og-image-2.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{story_ld}
+</script>
+<style>{story_css}</style>
+</head>
+<body>
+{GTM_BODY}
+<nav class="nav" aria-label="Site">
+ <div class="wrap navin">
+  <a class="brand" href="/">Matt Lyman</a>
+  <a class="back" href="/">Back to the main page</a>
+ </div>
+</nav>
+<main>
+ <article>
+  <h1>My story</h1>
+{story_body}
+  <figure><div class="photo"><img src="/images/matt-cycling.jpg" width="900" height="1200" loading="lazy" alt="Matt Lyman in a yellow cycling jersey and blue helmet, riding into low sun"></div></figure>
+  <div class="cta">
+   <a class="btn primary" href="/#proof">See the work</a>
+   <a class="btn ghost" href="/Matt_Lyman_Resume.pdf">Resume (PDF)</a>
+   <a class="btn ghost" href="{LI}" rel="noopener">LinkedIn</a>
+  </div>
+ </article>
+</main>
+<footer><div class="wrap">&copy; 2026 Matt Lyman. Seattle, WA. Built with Claude and GitHub, <a href="https://github.com/mattlymanized/mattlyman-site" rel="noopener">source is public</a>. This site uses Google Analytics to count visits.</div></footer>
+</body>
+</html>
+'''
+os.makedirs(f"{OUT}/story",exist_ok=True)
+open(f"{OUT}/story/index.html","w").write(story_page)
+
 # support files
 open(f"{OUT}/CNAME","w").write("mattlyman.com")
 open(f"{OUT}/.nojekyll","w").write("")
@@ -576,7 +690,7 @@ bots=["GPTBot","OAI-SearchBot","ChatGPT-User","ClaudeBot","Claude-SearchBot","Cl
 DIS="Disallow: /docs/\nDisallow: /tools/\n"
 robots="User-agent: *\nAllow: /\n"+DIS+"\n"+"".join(f"User-agent: {b}\nAllow: /\n"+DIS+"\n" for b in bots)+f"Sitemap: {SITE}/sitemap.xml\n"
 open(f"{OUT}/robots.txt","w").write(robots)
-open(f"{OUT}/sitemap.xml","w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n <url><loc>{SITE}/</loc><lastmod>2026-10-29</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>\n</urlset>\n')
+open(f"{OUT}/sitemap.xml","w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n <url><loc>{SITE}/</loc><lastmod>2026-10-29</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>\n <url><loc>{SITE}/story/</loc><lastmod>2026-12-11</lastmod><changefreq>yearly</changefreq><priority>0.8</priority></url>\n</urlset>\n')
 llms=f"""# Matt Lyman
 
 > B2B marketing leader based in Seattle with nearly 20 years in marketing. Specializes in demand generation and does his own marketing ops and AI work. Most recently VP of Marketing at Flosum. Open to VP and Head-of marketing roles at growth-stage B2B software companies where pipeline is the problem.
@@ -591,6 +705,7 @@ llms=f"""# Matt Lyman
 
 ## Links
 - [Home page]({SITE}/): full background, results, and FAQ
+- [My story]({SITE}/story/): Matt's career in his own words, from collections calls and a theater degree to VP of Marketing
 - [Resume (PDF)]({SITE}/Matt_Lyman_Resume.pdf)
 - [Full career record (PDF)]({SITE}/Matt_Lyman_Full_Career_Record.pdf): every role, result, talk, and testimonial
 - [LinkedIn]({LI}){(chr(10)+"- Email: "+EMAIL) if EMAIL else ""}
