@@ -421,7 +421,7 @@ footer{{padding:28px 0 40px;font-size:.85rem;color:var(--muted);text-align:cente
     </ul>
    </article>
   </div>
-  <p class="earlier">Earlier: B-Line, LLC, marketing specialist (2009 to 2011). G2 Web Services, marketing to financial institutions (2011 to 2015). AmericanCraftBeer.com, director of sales and marketing (2014 to 2017).</p>
+  <p class="earlier">Earlier: B-Line, LLC, marketing specialist (2009 to 2011). G2 Web Services, marketing to financial institutions (2011 to 2015). AmericanCraftBeer.com, director of sales and marketing (2014 to 2017). <a href="/Matt_Lyman_Full_Career_Record.pdf">The full career record (PDF)</a> has every role and result, back to 2004.</p>
  </div>
 </section>
 
@@ -553,6 +553,7 @@ footer{{padding:28px 0 40px;font-size:.85rem;color:var(--muted);text-align:cente
     <a class="btn primary" href="{LI}" rel="me noopener">Message Matt on LinkedIn</a>
     {EM_BTN}
     <a class="btn ghost" href="/Matt_Lyman_Resume.pdf">Resume (PDF)</a>
+    <a class="btn ghost" href="/Matt_Lyman_Full_Career_Record.pdf">Full career record (PDF)</a>
    </div>
   </div>
  </div>
@@ -591,6 +592,7 @@ llms=f"""# Matt Lyman
 ## Links
 - [Home page]({SITE}/): full background, results, and FAQ
 - [Resume (PDF)]({SITE}/Matt_Lyman_Resume.pdf)
+- [Full career record (PDF)]({SITE}/Matt_Lyman_Full_Career_Record.pdf): every role, result, talk, and testimonial
 - [LinkedIn]({LI}){(chr(10)+"- Email: "+EMAIL) if EMAIL else ""}
 - [R.I.D.E. 4 ALL](https://www.ride4all.org)
 
