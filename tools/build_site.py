@@ -16,7 +16,7 @@ faq=[
 ("What is Matt's experience with ABM and GEO/AEO?","At Flosum, Matt ran ABM across 51 named accounts and 10 AEs. Target accounts clicked at 3 to 7x the campaign average, and 7 became opportunities within five months. He also led an SEO and GEO/AEO rebuild with 120+ assets updated, rebuilt FAQs, and third-party authority placements, which took monthly search impressions from 70,000 to over one million."),
 ("How does Matt use AI?","Matt uses AI to build the context and keeps people on the decisions. At Flosum he worked with product marketing on an agent that tracks competitor and industry news for Sales, built an ABM dashboard that pulls ad, intent, and site data into one view, set up an AI SDR, and rebuilt content for AI search (GEO/AEO). At home he built FitQuest, a workout tracker, and a family operating manual on Claude. This site was built with Claude, and its code is public on GitHub. The AI section on this page has the details."),
 ("What roles is Matt open to?","Matt is open to VP and Head-of marketing roles at growth-stage B2B software companies where pipeline is the problem."),
-("What does Matt do outside of marketing?","He founded R.I.D.E. 4 ALL, a nonprofit for inclusive recreation, and is president of the Highline Special Needs PTA. He also rides bikes, a lot."),
+("What does Matt do outside of marketing?","He co-founded R.I.D.E. 4 ALL, a nonprofit for inclusive recreation, where he is treasurer, and is president of the Highline Special Needs PTA. He also rides bikes, a lot."),
 ("Where can I hear Matt talk about marketing and leadership?","Matt has been a guest on Marketers of Technology, Content Matters, The Hype Within, and Everything's Coming Up Marketing. He moderated six LeanData webinars on event strategy, co-selling, customer champions, and go-to-market efficiency, was a panelist at RevGenius's RevCon 2024 on scaling demand generation past $25M, and gave a Finovate talk on LeanData's revenue orchestration platform. Links to each are in the Talks, podcasts, and webinars section of this page."),
 ("Where is Matt based and how can I reach him?","Seattle, working remotely since 2020. "+EM_FAQ),
 ]
@@ -485,7 +485,7 @@ footer{{padding:28px 0 40px;font-size:.85rem;color:var(--muted);text-align:cente
     <p>In 2020 I rode 32.1 miles on March 21 to celebrate inclusion on World Down Syndrome Day. In 2021 and 2022 it became 321 miles over three days, Bellingham to Portland, with friends riding legs alongside me. Anyone could join, whether they rode 321 miles or 3.21 minutes.</p>
     <p>In 2022 we started <a href="https://www.ride4all.org" rel="noopener">R.I.D.E. 4 ALL</a>, a nonprofit for inclusive recreation. In 2025 and 2026 the ride evolved into Day of Play, a free event that brings kids of all abilities together to play in the same space, with the same activities.</p>
     <ul class="roles-list">
-     <li><strong>R.I.D.E. 4 ALL</strong>, founder and board member. Chair of 321 for 3.21.</li>
+     <li><strong>R.I.D.E. 4 ALL</strong>, co-founder and treasurer. Chair of 321 for 3.21.</li>
      <li><strong>Highline Special Needs PTA</strong>, president since 2024, vice president 2022 to 2024.</li>
     </ul>
     <div class="news">
@@ -587,7 +587,7 @@ llms=f"""# Matt Lyman
 - Flosum: marketing-influenced pipeline up about 26% from first month to the H2 2025 monthly average; cost per paid MQL down 87% and cost per meeting down 78% in six months; monthly search impressions up 1,329% after an SEO and GEO/AEO rebuild.
 - Chef: revenue team grew about 2.7x through acquisition by Progress; SDR and BDR teams averaged 120%+ of quota.
 - Award: named a FINITE Influential 30 Marketer in B2B SaaS, 2023.
-- Community: founder of R.I.D.E. 4 ALL (inclusive recreation nonprofit); president of the Highline Special Needs PTA.
+- Community: co-founder and treasurer of R.I.D.E. 4 ALL (inclusive recreation nonprofit); president of the Highline Special Needs PTA.
 
 ## Links
 - [Home page]({SITE}/): full background, results, and FAQ
