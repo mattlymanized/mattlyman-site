@@ -370,6 +370,10 @@ section{scroll-margin-top:62px}
 .pillar{background:var(--bg);border:1px solid var(--line);border-top:6px solid var(--yellow);border-radius:18px;padding:22px 24px}
 .pillar h3{font-size:1.5rem;margin-bottom:.4em}
 .pillar p{margin:0;font-size:.98rem}
+.pillars.two{grid-template-columns:repeat(2,1fr);margin-bottom:28px}
+.beliefs-h{font-size:1.5rem;margin:36px 0 .5em}
+.beliefs{margin:0;padding-left:1.2em;max-width:820px}
+.beliefs li{margin:0 0 .7em;font-size:1.02rem}
 .defn{font-size:1.12rem;font-weight:500;background:var(--yellow-soft);border-radius:14px;padding:20px 24px;max-width:860px;margin:0 0 28px}
 .more{margin:20px 0 0;font-size:.95rem}
 .lead-in{font-size:1.05rem;margin:0 0 22px;max-width:760px}
@@ -456,7 +460,7 @@ details p{padding-bottom:4px}
 footer{padding:28px 0 40px;font-size:.85rem;color:var(--muted);text-align:center}
 @media (max-width:820px){
  .hero .grid,.about,.story,.contact{grid-template-columns:1fr}
- .quotes,.pillars,.aigrid{grid-template-columns:1fr}
+ .quotes,.pillars,.pillars.two,.aigrid{grid-template-columns:1fr}
  .stats{grid-template-columns:1fr 1fr}
  .hero .grid{gap:28px}
  .portrait{order:-1}
@@ -479,9 +483,6 @@ footer{padding:28px 0 40px;font-size:.85rem;color:var(--muted);text-align:center
    <li><a href="#people">Testimonials</a></li>
    <li><a href="#ai">AI</a></li>
    <li><a href="#community">Community</a></li>
-   <li><a href="#talks">Talks</a></li>
-   <li><a href="#skills">Skills</a></li>
-   <li><a href="#faq">FAQ</a></li>
   </ul>
   <a class="btn ghost" href="https://www.linkedin.com/in/mattlyman" rel="me noopener">LinkedIn</a>
  </div>
@@ -491,10 +492,10 @@ footer{padding:28px 0 40px;font-size:.85rem;color:var(--muted);text-align:center
  <div class="wrap">
   <div class="grid">
    <div>
-    <span class="pill">B2B marketing leader</span>
+    <span class="pill">Pipeline fixer</span>
     <h1>Matt Lyman</h1>
-    <p class="sub">Demand generation built on stories buyers believe and numbers Sales trusts.</p>
-    <p>I fix pipeline. I find where it's actually broken: conversion rates, messaging that doesn't land, content that doesn't move buyers, and the handoffs between Marketing, Sales, and Customer Success where revenue leaks. Then I build the fix myself, with AI doing the digging, and coach the team to run it without me. Most recently VP of Marketing at Flosum, reporting to the CEO. Seattle, remote.</p>
+    <p class="sub">Software companies bring me in when marketing isn't producing the pipeline it should. I rebuild it: the team, the story and the systems behind it.</p>
+    <p>I started in collections with a theater degree, which turned out to be decent B2B training: a list, a phone, and people who don't want to hear from you. Nearly 20 years later I find where pipeline leaks, build the fix myself with AI doing the digging, and coach the team to run it without me. Most recently VP of Marketing at Flosum.</p>
     <p class="community-line">Named a FINITE Influential 30 Marketer in B2B SaaS, 2023.</p>
     <div class="cta">
      <a class="btn primary" href="https://www.linkedin.com/in/mattlyman" rel="me noopener">Message Matt on LinkedIn</a>
@@ -515,23 +516,29 @@ footer{padding:28px 0 40px;font-size:.85rem;color:var(--muted);text-align:center
    <div class="stat"><div class="n">120%+</div><div class="l">Average quota attainment of the SDR and BDR teams I led</div><div class="s">Chef Software</div></div>
   </div>
 
-  <figure class="pull">
-   <blockquote>&ldquo;Matt's leadership style is one of empowerment. He sets the culture and direction and has allowed me to go take risks without the fear of failure. I have grown so much under his leadership.&rdquo;</blockquote>
-   <cite>Chengxin Tan, Director, Demand Generation, Ivo. Direct report.</cite>
-  </figure>
  </div>
 </header>
+
+<section id="hire" class="alt">
+ <div class="wrap">
+  <h2>If you hired me Monday</h2>
+  <div class="pillars">
+   <div class="pillar"><h3>Week one</h3><p>I don't launch anything. I read. Won and lost deal calls, the funnel stage by stage, the handoff from MQL to meeting, and whatever your website says to someone who's never heard of you.</p></div>
+   <div class="pillar"><h3>Week two</h3><p>I tell you where it's leaking, with the numbers. It's rarely where the team thinks.</p></div>
+   <div class="pillar"><h3>The rest of the quarter</h3><p>I fix the leak that pays back fastest, and we agree on kill numbers before we spend a dollar. By the end of the quarter the team runs it without me in the room.</p></div>
+  </div>
+ </div>
+</section>
 
 <section id="about">
  <div class="wrap about">
   <div>
    <h2>About</h2>
-   <p class="lead">I'm a B2B marketing executive. Software companies bring me in when marketing isn't producing the pipeline it should, and I rebuild it: the team, the story and the systems behind it.</p>
    <p>I review customer calls, talk to the people who said yes and the ones who said no, and build programs around what I find. Nearly 20 years in marketing, most recently at Chef, LeanData, and Flosum, where I managed managers, ran teams of 4 to 7, and built a lot of the machinery myself: a Marketo rebuild, executive dashboards, a competitor-tracking agent.</p>
    <p>At Flosum, I scrapped product-first messaging and rebuilt the strategic narrative from the ground up, then made sure the numbers behind it were ones Sales believed. <a href="#b2h">Here's how I think about buyers.</a></p>
    <p>I use AI to build the context and keep people on the decisions. <a href="#ai">Here's what that looks like.</a></p>
    <p>My job is to coach my team well enough that they can take my job and go find a bigger one.</p>
-   <p>Alongside my early software roles, I also ran sales and marketing for a craft beer publication. Before any of it, I started out in collections with a theater degree. <a href="/story/">Here's the whole story.</a></p>
+   <p>Alongside my early software roles, I also ran sales and marketing for a craft beer publication. <a href="/story/">Here's the whole story.</a></p>
   </div>
   <figure class="photo-fig">
    <div class="photo"><img src="/images/matt-cycling.jpg" width="900" height="1200" loading="lazy" alt="Matt Lyman in a yellow cycling jersey and blue helmet, riding into low sun"></div>
@@ -549,6 +556,15 @@ footer{padding:28px 0 40px;font-size:.85rem;color:var(--muted);text-align:center
    <div class="pillar"><h3>What I make</h3><p>Content that sounds like a person wrote it. I've tested humor in B2B, borrowed emotional tactics from consumer marketing, and learned more from lost deals than won ones.</p></div>
    <div class="pillar"><h3>How the team works</h3><p>The same rule runs inside the team. People do their best work when they feel seen and heard, and the people who've worked for me say so. I run the team on OKRs tied to monthly and quarterly results, and I write the operating manual so nobody has to guess how we work. <a href="#people">See what they say.</a></p></div>
   </div>
+  <h3 class="beliefs-h">Things I believe</h3>
+  <ul class="beliefs">
+   <li>You don't need a bigger ad budget. You need customers who tell two friends. At Chef, our champions brought their bosses to roadshows.</li>
+   <li>Ads work once you know which message earns attention. Test cheap, and agree on kill numbers before you start.</li>
+   <li>Speaking to humans doesn't mean giving up your messaging. Keep one core message and adapt it for whoever's reading.</li>
+   <li>Fixing your website is boring work that keeps paying off. AI assistants are already quoting it, whether it's ready or not.</li>
+   <li>When the team loses, the leader says &ldquo;I'm responsible.&rdquo; Out loud, without throwing anyone's name out there.</li>
+   <li>I'm a builder. My grandfather and dad held patents, and their lab furniture is still bolted into dozens of colleges. I built a treehouse during Covid. I build marketing teams the same way: clear plans, real problems, and room for the fun details.</li>
+  </ul>
   <p class="more">The long version: <a href="https://podcasts.apple.com/us/podcast/welcome-to-the-era-of-b2h-w-matt-lyman/id1747223698?i=1000723724993" rel="noopener">Welcome to the era of B2H</a>, on Marketers of Technology.</p>
  </div>
 </section>
@@ -556,6 +572,11 @@ footer{padding:28px 0 40px;font-size:.85rem;color:var(--muted);text-align:center
 <section id="proof">
  <div class="wrap">
   <h2>The work</h2>
+  <p class="sublabel">Two stories behind the numbers</p>
+  <div class="pillars two">
+   <div class="pillar"><h3>87% cheaper paid MQLs</h3><p>At Flosum, one Google content campaign that launched in late October was quietly outperforming everything else. We moved money to it, tightened the targeting and bidding, and the agency ran 35 rounds of changes against it. Six months later cost per paid MQL was down 87%. Spend went up, and meetings from paid went from 3 a month to 17.</p></div>
+   <div class="pillar"><h3>1.3% to 10%</h3><p>At LeanData, 1.3% of leads became qualified opportunities. We rebuilt lead scoring around who actually buys instead of who downloads the most. For seven straight months in 2023, conversion ran above 10%.</p></div>
+  </div>
   <div class="roles">
    <article class="role">
     <header><h3>Flosum</h3><span class="when">Apr 2025 to Jun 2026</span></header>
@@ -639,7 +660,7 @@ footer{padding:28px 0 40px;font-size:.85rem;color:var(--muted);text-align:center
   <p class="lead-in">The facts a marketing team needs are scattered: call transcripts in one tool, intent data in another, competitor news across a dozen tabs. I use AI to pull it together so the team starts every decision already caught up. The judgment stays with people. Which story to tell, which account to chase, what to stop doing.</p>
   <div class="aigrid">
    <div class="aicard"><h3>Competitor and industry news agent</h3><p>Built with product marketing at Flosum. It reads competitor sites, blogs, podcasts, and webinar transcripts, drops what changed into a shared sheet, and hands Sales the short version. It does the reading. Sales and product marketing decide what to say back.</p></div>
-   <div class="aicard"><h3>ABM dashboard and AI SDR</h3><p>One view of ad, intent, and site data across 51 target accounts, plus executive review dashboards. AEs see which accounts are warming before they pick up the phone. I also set up the AI SDR.</p></div>
+   <div class="aicard"><h3>ABM dashboard and AI SDR</h3><p>One view of ad, intent, and site data across 51 target accounts, plus executive review dashboards. AEs see which accounts are warming before they pick up the phone. I also set up the AI SDR. Demo requests went up 20%+ after it went live.</p></div>
    <div class="aicard"><h3>Search that AI can quote</h3><p>I rebuilt content so AI search tools can find and cite it: 120+ asset updates, FAQ rebuilds, and third-party authority placements. Monthly search impressions grew 1,329% alongside it. Buyers ask AI first now, so the content has to give it the right context about us.</p></div>
    <div class="aicard"><h3>This site</h3><p>Built with Claude. It has structured data, an llms.txt file, and FAQ markup so AI search can read it. Claude drafts the code, and I review every change before it ships. <a href="https://github.com/mattlymanized/mattlyman-site" rel="noopener">The code is public.</a></p></div>
   </div>
@@ -705,12 +726,8 @@ footer{padding:28px 0 40px;font-size:.85rem;color:var(--muted);text-align:center
  <div class="wrap skills">
   <h2>Skills and tools</h2>
   <dl class="skl">
-   <div><dt>Focus</dt><dd>Marketing leadership, demand generation, ABM, paid media, SEO and GEO/AEO, AI workflows and agents, messaging and narrative, positioning, brand, thought leadership, lifecycle and lead scoring, attribution, pipeline forecasting, OKR planning, marketing operations, outbound and enrichment, sales and BDR alignment, product and category launches, events, sponsorships.</dd></div>
-   <div><dt>Marketing automation, CRM, and reporting</dt><dd>Marketo, HubSpot, Eloqua, Pardot, Salesforce, Looker.</dd></div>
-   <div><dt>ABM, sales, and enrichment</dt><dd>LeanData, Qualified, Outreach, Salesloft, Demandbase, 6sense, UserGems, Intellimize, ZoomInfo, Clearbit, Cognism.</dd></div>
-   <div><dt>AI and build</dt><dd>Claude, ChatGPT, GitHub.</dd></div>
-   <div><dt>Project management</dt><dd>Jira, Notion, Asana, Airtable.</dd></div>
-   <div><dt>Certifications</dt><dd>Pavilion AI in GTM School (2026). LinkedIn Advertising Fundamentals (2026). Pavilion Customer-Centric Growth (2025). Asana Ambassador (2025). Demandbase Account-Based GTM (2025). 6sense Fundamentals of Next-Gen Marketing (2025). Marketing Psychology and Consumer Behavior (2025). Asana Foundations (2024). Six Sigma Green Belt. <a href="https://certified.joinpavilion.com/profile/mattlyman60412/wallet" rel="noopener">Verify credentials</a>.</dd></div>
+   <div><dt>Tools</dt><dd>Marketo, HubSpot, Eloqua, Pardot, Salesforce, Looker, LeanData, Qualified, Outreach, Salesloft, Demandbase, 6sense, UserGems, Intellimize, ZoomInfo, Clearbit, Cognism, Claude, ChatGPT, GitHub, Jira, Notion, Asana, Airtable.</dd></div>
+   <div><dt>Certifications</dt><dd>Pavilion AI in GTM School (2026). Pavilion Customer-Centric Growth (2025). Asana Ambassador (2025). Demandbase Account-Based GTM (2025). 6sense Fundamentals of Next-Gen Marketing (2025). Asana Foundations (2024). Six Sigma Green Belt. <a href="https://certified.joinpavilion.com/profile/mattlyman60412/wallet" rel="noopener">Verify credentials</a>.</dd></div>
    <div><dt>Training</dt><dd>MBA, Global Marketing Management. Franklin Covey and Dale Carnegie leadership training.</dd></div>
   </dl>
  </div>
